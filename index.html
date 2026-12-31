@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141311">
+  <title>Agentic GBL - Game-Based Learning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Cormorant+Garamond:wght@600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="brand" type="button" data-page="page-1" aria-label="Về trang tổng quan">
+      <span class="brand-mark">A</span>
+      <span><strong>Agentic GBL</strong><small>AICB Lab</small></span>
+    </button>
+    <nav class="nav-tabs" aria-label="Điều hướng chính">
+      <button class="nav-tab active" type="button" data-page="page-1">Tổng quan</button>
+      <button class="nav-tab" type="button" data-page="page-2">Lý do & mô phỏng</button>
+      <button class="nav-tab" type="button" data-page="page-3">Phòng họp AI</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="view active" id="page-1">
+      <section class="hero section-pad">
+        <div class="hero-copy">
+          <p class="kicker">TƯƠNG TÁC HỌC TẬP · BÁO CÁO NGHIÊN CỨU</p>
+          <h1>Toward Game-Based Learning <em>in the Era of Agentic AI</em></h1>
+          <p class="lede">Biến lớp học hoạch định quảng cáo truyền thống thành trò chơi nhập vai thực chiến, với chín tác tử AI phản biện theo vai trò chuyên môn.</p>
+          <div class="hero-actions">
+            <button class="button primary" type="button" data-page="page-2">Khám phá lý do & chơi mô phỏng <i class="fa-solid fa-arrow-right"></i></button>
+            <button class="button ghost" type="button" data-page="page-3">Vào Phòng họp AI</button>
+          </div>
+        </div>
+        <div class="classroom-compare" aria-label="So sánh lớp học truyền thống và lớp học đa tác tử">
+          <article class="compare-card classic">
+            <div class="compare-label">Lớp học truyền thống</div>
+            <div class="progress-ring" style="--progress: 1"><span>1%</span></div>
+            <p>Phản hồi chậm, tiến độ khó thấy</p>
+          </article>
+          <div class="compare-divider"><i class="fa-solid fa-arrow-right"></i></div>
+          <article class="compare-card game">
+            <div class="compare-label">Multi-Agent Game-Based</div>
+            <div class="feedback-pulse"><i class="fa-solid fa-bolt"></i><span>PHẢN HỒI<br>NGAY</span></div>
+            <p>Chơi — thử — nhận phản biện</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="stats section-pad" aria-label="Số liệu nổi bật">
+        <article><strong data-counter="9" data-suffix="">9</strong><span>AI Judges</span><small>Phản biện đa góc độ</small></article>
+        <article><strong data-counter="10" data-suffix="">10</strong><span>Campaign Levels</span><small>Mỗi tuyến cốt truyện</small></article>
+        <article><strong data-counter="1.3" data-suffix="M+">1.3M+</strong><span>Digital Avatars</span><small>Báo cáo 2024, Nature</small></article>
+        <article><strong data-counter="3" data-suffix="">3</strong><span>Hạng thẻ kiến thức</span><small>SSR · SR · R</small></article>
+      </section>
+
+      <section class="box-section section-pad">
+        <div class="section-heading">
+          <p class="kicker">MÔ HÌNH CỐT LÕI</p>
+          <h2>Mở hộp phản hồi</h2>
+        </div>
+        <div class="shell-switch" role="tablist" aria-label="So sánh mô hình cũ và mới">
+          <button class="shell-tab active" type="button" role="tab" data-shell="old">Empty Shell</button>
+          <button class="shell-tab" type="button" role="tab" data-shell="new">Open the Box!</button>
+        </div>
+        <div class="box-stage">
+          <div class="box-panel old active" data-box="old">
+            <div class="box-flow">
+              <div><span>01</span><b>Prompt</b></div>
+              <i class="fa-solid fa-arrow-right"></i>
+              <div class="black-box"><i class="fa-solid fa-box"></i><b>Hộp đen</b></div>
+              <i class="fa-solid fa-arrow-right"></i>
+              <div><span>03</span><b>Assignment</b></div>
+            </div>
+            <p>Làm bài đối phó, ít thông tin về vì sao kết quả chưa đạt.</p>
+          </div>
+          <div class="box-panel new" data-box="new">
+            <div class="open-box">
+              <div class="feedback-rail">Phản hồi xây dựng</div>
+              <div class="feedback-rail">Môi trường thực tế</div>
+              <div class="feedback-rail">Phần thưởng rõ ràng</div>
+            </div>
+            <p>Mỗi bước đều cho người học biết điều gì cần cải thiện và làm tiếp theo.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="quote-section section-pad">
+        <blockquote>
+          “Use AI right: Don't package tasks into prompts; instead, unpack them into constructive feedbacks.”
+        </blockquote>
+        <p>— Mengjiao Yin · AICB Lab</p>
+      </section>
+    </section>
+
+    <section class="view" id="page-2">
+      <section class="page-intro section-pad">
+        <p class="kicker">TẠI SAO CẦN THAY ĐỔI</p>
+        <h1>The Worst-Designed Game Ever</h1>
+        <p>Lớp học có thể trở thành một trò chơi kém thiết kế: tiến độ chậm, trải nghiệm nhàm chán và luật thắng–thua không rõ.</p>
+      </section>
+
+      <section class="weakness-grid section-pad">
+        <article><span>01</span><i class="fa-solid fa-hourglass-half"></i><h3>Delayed Feedback</h3><p>Phản hồi chậm, tiến độ bị kẹt ở <b>1%</b>.</p></article>
+        <article><span>02</span><i class="fa-solid fa-person-snowboarding"></i><h3>Tedious Gameplay</h3><p>Thiếu tương tác, cạnh tranh và mục tiêu gần.</p></article>
+        <article><span>03</span><i class="fa-solid fa-trophy"></i><h3>Unclear Rewards</h3><p>Luật thắng–thua và phần thưởng mơ hồ.</p></article>
+      </section>
+
+      <section class="landscape section-pad">
+        <div class="section-heading"><p class="kicker">AI BEHAVIOR RESEARCH</p><h2>Ba trụ cột tương tác</h2></div>
+        <div class="landscape-tabs" role="tablist">
+          <button class="landscape-tab active" type="button" data-landscape="intimacy">Digital Intimacy</button>
+          <button class="landscape-tab" type="button" data-landscape="collaboration">AI Collaboration & Production</button>
+          <button class="landscape-tab" type="button" data-landscape="agency">AI Agency Services</button>
+        </div>
+        <div class="landscape-stage">
+          <div class="landscape-visual" aria-hidden="true"><span class="node n1"></span><span class="node n2"></span><span class="node n3"></span><span class="orbit"></span></div>
+          <div><h3 id="landscape-title">Kết nối số có cảm xúc</h3><p id="landscape-copy">Tác tử AI duy trì quan hệ học tập liên tục, hiểu vai trò và bối cảnh của người học.</p></div>
+        </div>
+      </section>
+
+      <section class="pipeline-section section-pad">
+        <div class="section-heading"><p class="kicker">QUY TRÌNH HOẠT ĐỘNG</p><h2>Chọn chế độ chơi</h2></div>
+        <div class="mode-switch">
+          <button class="mode-tab active" type="button" data-mode="free">Free Mode</button>
+          <button class="mode-tab" type="button" data-mode="campaign">Campaign Mode</button>
+        </div>
+        <div class="pipeline free active" data-pipeline="free">
+          <button type="button" data-step="0"><span>01</span><b>Generate Brief</b></button>
+          <i class="fa-solid fa-arrow-right"></i>
+          <button type="button" data-step="1"><span>02</span><b>Agent Q&A</b></button>
+          <i class="fa-solid fa-arrow-right"></i>
+          <button type="button" data-step="2"><span>03</span><b>Import Proposal</b></button>
+          <i class="fa-solid fa-arrow-right"></i>
+          <button type="button" data-step="3"><span>04</span><b>9 Judges Review</b></button>
+          <i class="fa-solid fa-arrow-right"></i>
+          <button type="button" data-step="4"><span>05</span><b>Idea Street</b></button>
+        </div>
+        <div class="pipeline campaign" data-pipeline="campaign">
+          <button type="button" data-campaign="0"><span>I</span><b>Client Battle Royale</b></button>
+          <i class="fa-solid fa-arrow-right"></i>
+          <button type="button" data-campaign="1"><span>X</span><b>Copywriting Comeback</b></button>
+          <i class="fa-solid fa-arrow-right"></i>
+          <button type="button" data-campaign="2"><span>10</span><b>Midnight Billboard Mystery</b></button>
+        </div>
+        <article class="step-detail" id="step-detail">
+          <p class="kicker">BƯỚC ĐANG CHỌN</p>
+          <h3>Generate Brief</h3>
+          <p>Giảng viên hoặc hệ thống tạo đề bài thực tế, ví dụ: chiến dịch TeaPure với ngân sách $300k.</p>
+        </article>
+      </section>
+
+      <section class="duel-section section-pad">
+        <div class="duel-title">
+          <span class="duel-icon"><i class="fa-solid fa-clapperboard"></i></span>
+          <div><p class="kicker">KNOWLEDGE CARD DUEL</p><h2>Pitch Battle</h2></div>
+          <div class="round-clock"><span id="round-number">Lượt 1 / 4</span><b id="duel-clock">27</b></div>
+        </div>
+        <div class="budget-board">
+          <article class="team-panel star-team"><span class="team-dot"></span><div><small>Đội</small><b>Star Ads</b></div><div class="budget-track"><div id="star-budget" class="budget-fill"></div></div><strong id="star-value">100</strong></article>
+          <article class="team-panel wave-team"><span class="team-dot"></span><div><small>Đội</small><b>Wave Media</b></div><div class="budget-track"><div id="wave-budget" class="budget-fill"></div></div><strong id="wave-value">100</strong></article>
+        </div>
+        <div class="duel-arena">
+          <div class="question-box">
+            <p id="question-type">Câu hỏi 1 · Single Core Message</p>
+            <h3 id="question-text">Nguyên tắc nào giúp chiến dịch truyền tải một thông điệp duy nhất?</h3>
+            <div class="answers" id="answers"></div>
+          </div>
+          <div class="battle-stage" aria-label="Sân đấu Creative Cup">
+            <div class="battle-sky"><span></span><span></span><span></span></div>
+            <div class="battle-light"></div>
+            <div class="duel-avatar avatar-left"><i class="fa-solid fa-user-astronaut"></i></div>
+            <div class="duel-avatar avatar-right"><i class="fa-solid fa-user-tie"></i></div>
+            <div class="battle-platform"></div>
+            <strong>Creative Cup</strong>
+          </div>
+        </div>
+        <div class="card-grid" id="card-grid">
+          <button type="button" class="knowledge-card ssr" data-card="SSR"><span>SSR</span><i class="fa-solid fa-lightbulb"></i><b>Creative Card</b><small>Đúng: đối thủ −25 · Sai: bạn −25</small></button>
+          <button type="button" class="knowledge-card r" data-card="R"><span>R</span><i class="fa-solid fa-tower-broadcast"></i><b>Media Card</b><small>Đúng: đối thủ −15 · Sai: bạn −15</small></button>
+          <button type="button" class="knowledge-card sr" data-card="SR"><span>SR</span><i class="fa-solid fa-chess"></i><b>Strategy Card</b><small>Đúng: đối thủ −20 · Sai: bạn −20</small></button>
+        </div>
+        <div class="duel-actions"><p id="duel-message" aria-live="polite">Chọn một thẻ bài để bắt đầu lượt đấu.</p><button class="button ghost" id="reset-duel" type="button">Đặt lại trận đấu</button></div>
+      </section>
+
+      <section class="economy-section section-pad">
+        <div class="economy-head">
+          <div><p class="kicker">IDEA STREET ECONOMY</p><h2>Mua bảng hiệu & linh vật</h2></div>
+          <div class="coin-wallet"><i class="fa-solid fa-coins"></i><span><b id="coin-count">20</b> $</span></div>
+        </div>
+        <div class="shop-grid">
+          <article><span class="shop-item-sign wood">WOOD</span><h3>Bảng hiệu gỗ</h3><p>$20</p><button type="button" data-cost="20" data-item="Bảng hiệu gỗ">Trang bị</button></article>
+          <article><span class="shop-item-sign gilded">GILDED</span><h3>Bảng hiệu dát vàng</h3><p>$45</p><button type="button" data-cost="45" data-item="Bảng hiệu dát vàng">Trang bị</button></article>
+          <article><span class="shop-item-sign crystal">CRYSTAL</span><h3>Bảng hiệu pha lê</h3><p>$70</p><button type="button" data-cost="70" data-item="Bảng hiệu pha lê">Trang bị</button></article>
+          <article><span class="shop-item-sign holo">HOLO</span><h3>Bảng hiệu hologram</h3><p>$100</p><button type="button" data-cost="100" data-item="Bảng hiệu hologram">Trang bị</button></article>
+        </div>
+      </section>
+    </section>
+
+    <section class="view dark" id="page-3">
+      <section class="room-header section-pad">
+        <div><p class="kicker">HỘI ĐỒNG 9 TÁC TỬ AI · PHẢN BIỆN ĐỀ XUẤT</p><h1>Phòng họp tranh biện</h1></div>
+        <label class="tts-toggle"><input type="checkbox" id="tts-toggle"><span></span>Đọc thành tiếng</label>
+      </section>
+
+      <section class="proposal-section section-pad">
+        <div class="proposal-picker" id="proposal-picker">
+          <button type="button" class="proposal-card active" data-proposal="0"><span>Hạng C</span><b>Wave Media</b><p>Định vị tốt nhưng thiếu bảng chi phí & kế hoạch thực thi.</p></button>
+          <button type="button" class="proposal-card" data-proposal="1"><span>Hạng A</span><b>Tối ưu ngân sách</b><p>Phân bổ $300k minh bạch, chỉ số KPI và hiệu quả đầu tư rõ ràng.</p></button>
+          <button type="button" class="proposal-card" data-proposal="2"><span>Hạng B-</span><b>Thiên sáng tạo</b><p>Hook bùng nổ nhưng vận hành và kiểm soát chi phí yếu.</p></button>
+        </div>
+        <form class="custom-brief" id="custom-brief">
+          <label for="brief-input">Hoặc nhập ý tưởng ngắn</label>
+          <div><input id="brief-input" maxlength="180" placeholder="Ví dụ: Trà trái cây cho Gen Z, ưu tiên TikTok..."><button type="button" id="analyze-brief">Phân tích</button></div>
+        </form>
+      </section>
+
+      <section class="board-section section-pad">
+        <aside class="judge-list" id="judge-list"></aside>
+        <div class="debate-column">
+          <div class="debate-controls">
+            <button class="button primary" id="start-debate" type="button"><i class="fa-solid fa-play"></i> Bắt đầu phiên họp</button>
+            <button class="icon-button" id="pause-debate" type="button" aria-label="Tạm dừng"><i class="fa-solid fa-pause"></i></button>
+            <button class="icon-button" id="replay-debate" type="button" aria-label="Phát lại"><i class="fa-solid fa-rotate-right"></i></button>
+          </div>
+          <div class="debate-log" id="debate-log" aria-live="polite">
+            <div class="debate-empty"><i class="fa-solid fa-scale-balanced"></i><p>Chọn kịch bản và bắt đầu phiên họp.</p></div>
+          </div>
+        </div>
+        <aside class="verdict-panel">
+          <div class="grade" id="grade">C</div>
+          <canvas id="radar-chart" aria-label="Biểu đồ radar đánh giá 9 chiều"></canvas>
+          <div class="verdict-copy">
+            <h3>Tổng kết chung</h3>
+            <p id="overall-summary"></p>
+            <h3 class="sage">Điểm mạnh chính</h3>
+            <p id="strengths"></p>
+            <h3 class="terracotta">Điểm cần cải thiện</h3>
+            <p id="weaknesses"></p>
+          </div>
+        </aside>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <span>Agentic GBL · AICB Lab</span>
+    <span>Toward Game-Based Learning in the Era of Agentic AI</span>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
